@@ -1,6 +1,10 @@
 {
   "schema": 1,
   "resource": "zero_notify",
-  "version": "0.2.1",
-  "download": "https://portal.cfx.re/assets/granted-assets"
+  "version": "0.3.12",
+  "download": "https://portal.cfx.re/assets/granted-assets",
+  "notes": [
+    "ES: Adapta los fondos de la cabecera, botones, iconos y controles de sonido al color de fondo de la interfaz. El acento sigue identificando selecciones y estados activos.",
+    "EN: Bases header, button, icon, and sound control surfaces on the selected interface background. The accent continues to indicate selections and active states."
+  ]
 }
